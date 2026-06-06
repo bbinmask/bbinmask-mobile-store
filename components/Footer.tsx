@@ -108,10 +108,10 @@ export default function Footer() {
 
         <div className="border-t border-white/10 mt-12 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-[#86868b] text-sm">
-            © 2025 iPhone Hub, Khatima. All rights reserved.
+            &copy; 2026 iPhone Hub, Khatima. All rights reserved.
           </p>
           <p className="text-[#86868b] text-xs">
-            Premium Phones. Trusted Deals. ✦
+            Premium Phones. Trusted Deals.
           </p>
         </div>
       </div>

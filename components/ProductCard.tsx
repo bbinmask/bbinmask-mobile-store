@@ -1,8 +1,8 @@
-"use client";
-import Image from "next/image";
 import Link from "next/link";
-import { Product } from "../data/products";
+import { Product } from "@/types/product.type";
 import { ArrowUpRight, Sparkles } from "lucide-react";
+import { formatPrice } from "@/utils/format";
+import Image from "next/image";
 
 interface ProductCardProps {
   product: Product;
@@ -15,36 +15,50 @@ const conditionColors: Record<string, string> = {
   Used: "bg-[#f5f5f7] text-[#6e6e73]",
 };
 
-export default function ProductCard({ product }: ProductCardProps) {
+export default function ProductCard({ product, index = 0 }: ProductCardProps) {
+  const defaultVariant = product.variants?.[0];
+  const imageSrc = product.banner;
+
   return (
     <Link href={`/product/${product.id}`} className="block group">
-      <div className="product-card bg-white rounded-3xl overflow-hidden border border-[#f0f0f0] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 cursor-pointer">
-        {/* Image Container */}
-        <div className="relative aspect-[4/3] bg-[#f5f5f7] overflow-hidden">
+      <div
+        className="bg-white rounded-3xl overflow-hidden border border-[#f0f0f0] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 hover:border-[#e0e0e0] cursor-pointer"
+        style={{ transitionDelay: `${index * 30}ms` }}
+      >
+        {/* Image */}
+        <div className="relative aspect-4/3 bg-[#f5f5f7] overflow-hidden">
           <Image
-            src={product.images[0]}
+            width={1000}
+            height={1000}
+            src={imageSrc}
             alt={product.name}
-            fill
-            className="object-cover transition-transform duration-700 group-hover:scale-110"
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
           />
-          {/* Badge */}
+
           {product.badge && (
             <div className="absolute top-3 left-3 flex items-center gap-1 bg-white/90 backdrop-blur-sm text-black text-xs font-semibold px-2.5 py-1 rounded-full shadow-sm">
               <Sparkles size={10} />
               {product.badge}
             </div>
           )}
-          {/* Condition */}
+
           <div
             className={`absolute top-3 right-3 text-xs font-semibold px-2.5 py-1 rounded-full ${
-              conditionColors[product.condition]
+              conditionColors[product.condition] ||
+              "bg-[#f5f5f7] text-[#6e6e73]"
             }`}
           >
             {product.condition}
           </div>
-          {/* Hover Overlay */}
-          <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-all duration-500" />
+
+          {/* Hover shine overlay */}
+          <div
+            className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
+            style={{
+              background:
+                "linear-gradient(135deg, rgba(255,255,255,0.12) 0%, transparent 60%)",
+            }}
+          />
         </div>
 
         {/* Content */}
@@ -66,11 +80,11 @@ export default function ProductCard({ product }: ProductCardProps) {
           <div className="mt-4 flex items-center justify-between">
             <div>
               <span className="text-lg font-bold text-[#1d1d1f]">
-                {product.price}
+                {formatPrice(product.variants[0].price)}
               </span>
-              {product.originalPrice && (
+              {product.basePrice > 0 && (
                 <span className="text-sm text-[#86868b] line-through ml-2">
-                  {product.originalPrice}
+                  {formatPrice(product.basePrice)}
                 </span>
               )}
             </div>

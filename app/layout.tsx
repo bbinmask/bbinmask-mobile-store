@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/components/Header";
-import WhatsAppFab from "@/components/WhatsAppFab";
 
 export const metadata: Metadata = {
   title: "iPhone Hub – Premium Phones. Trusted Deals.",
@@ -37,8 +36,7 @@ export default function RootLayout({
       <link rel="manifest" href="/site.webmanifest" />
       <body>
         <Header />
-        <main>{children}</main>
-        <WhatsAppFab />
+        <main className={`mt-14`}>{children}</main>
       </body>
     </html>
   );

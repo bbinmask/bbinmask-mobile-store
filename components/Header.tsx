@@ -7,12 +7,23 @@ import Image from "next/image";
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [menuMounted, setMenuMounted] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  /* Stagger mount so CSS transition fires on open */
+  const openMenu = () => {
+    setMenuOpen(true);
+    setTimeout(() => setMenuMounted(true), 10);
+  };
+  const closeMenu = () => {
+    setMenuMounted(false);
+    setTimeout(() => setMenuOpen(false), 280);
+  };
 
   const navLinks = [
     { label: "Home", href: "/" },
@@ -24,23 +35,23 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed  border z-50 transition-all duration-500 ${
+      className={`fixed z-50 transition-all bg-white duration-500 border ${
         scrolled
-          ? "glass top-2 left-2 rounded-full right-2 border-[#d2d2d7]/50 shadow-sm"
-          : "left-0 top-0 right-0 bg-transparent border-transparent"
-      }`}
+          ? "glass top-2 left-2 right-2 opacity-80 border-[#d2d2d7]/50 shadow-sm"
+          : "left-0 top-0 right-0 border-transparent"
+      } ${menuOpen ? "rounded-xl opacity-100" : "rounded-full"}`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between h-14">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 group">
           <Image
             alt="Logo"
-            className="rounded-full w-8 h-8  bg-transparent flex items-center justify-center shadow-md group-hover:scale-110 transition-transform duration-300"
-            width={1000}
-            height={1000}
+            className="rounded-full w-8 h-8 bg-transparent flex items-center justify-center shadow-md group-hover:scale-110 transition-transform duration-300"
+            width={64}
+            height={64}
             src="/logo.png"
           />
-          <span className="text-[17px] font-semibold text-[#1d1d1f] tracking-tight hidden sm:block">
+          <span className="text-sm font-semibold text-[#1d1d1f] tracking-tighter hidden sm:block">
             iPhone Hub
           </span>
         </Link>
@@ -69,32 +80,52 @@ export default function Header() {
             Shop Now
           </Link>
           <button
-            onClick={() => setMenuOpen(!menuOpen)}
+            onClick={menuOpen ? closeMenu : openMenu}
             className="md:hidden p-2 rounded-xl hover:bg-[#f5f5f7] transition-colors"
             aria-label="Toggle menu"
           >
-            {menuOpen ? <X size={20} /> : <Menu size={20} />}
+            <div className="relative w-5 h-5">
+              <span
+                className={`absolute inset-0 flex items-center justify-center transition-all duration-200 ${
+                  menuOpen ? "opacity-100 rotate-0" : "opacity-0 rotate-90"
+                }`}
+              >
+                <X size={20} />
+              </span>
+              <span
+                className={`absolute inset-0 flex items-center justify-center transition-all duration-200 ${
+                  menuOpen ? "opacity-0 -rotate-90" : "opacity-100 rotate-0"
+                }`}
+              >
+                <Menu size={20} />
+              </span>
+            </div>
           </button>
         </div>
       </div>
 
-      {/* Mobile Menu */}
+      {/* Mobile Menu — animated slide-down */}
       {menuOpen && (
-        <div className="md:hidden glass border-t border-[#d2d2d7]/50 px-4 py-6 flex flex-col gap-4">
-          {navLinks.map((link) => (
+        <div
+          className={`md:hidden glass bg-white/90 border-t border-[#d2d2d7]/50 px-4 py-6 flex flex-col gap-1 overflow-hidden transition-all duration-280 ease-out ${
+            menuMounted ? "max-h-100 opacity-100" : "max-h-0 opacity-0"
+          }`}
+        >
+          {navLinks.map((link, i) => (
             <Link
               key={link.href}
               href={link.href}
-              onClick={() => setMenuOpen(false)}
-              className="text-base font-medium text-[#1d1d1f] py-2 border-b border-[#f0f0f0] last:border-0"
+              onClick={closeMenu}
+              className="text-base bg-white font-medium text-[#1d1d1f] py-3 px-2 border-b border-[#f0f0f0] last:border-0 rounded-xl hover:bg-[#f5f5f7] transition-colors"
+              style={{ transitionDelay: menuMounted ? `${i * 40}ms` : "0ms" }}
             >
               {link.label}
             </Link>
           ))}
           <Link
             href="/products"
-            onClick={() => setMenuOpen(false)}
-            className="mt-2 w-full text-center py-3 bg-black text-white rounded-full font-medium text-sm"
+            onClick={closeMenu}
+            className="mt-3 w-full text-center py-3 bg-black text-white rounded-full font-medium text-sm hover:bg-gray-800 transition-colors"
           >
             Browse All Products
           </Link>

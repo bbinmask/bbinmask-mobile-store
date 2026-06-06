@@ -47,14 +47,14 @@ function ProductsContent() {
     }
     if (sortBy === "price-asc") {
       result = result.sort((a, b) => {
-        const aPrice = parseInt(a.price.replace(/[^0-9]/g, ""));
-        const bPrice = parseInt(b.price.replace(/[^0-9]/g, ""));
+        const aPrice = parseInt(a.basePrice.toString().replace(/[^0-9]/g, ""));
+        const bPrice = parseInt(b.basePrice.toString().replace(/[^0-9]/g, ""));
         return aPrice - bPrice;
       });
     } else if (sortBy === "price-desc") {
       result = result.sort((a, b) => {
-        const aPrice = parseInt(a.price.replace(/[^0-9]/g, ""));
-        const bPrice = parseInt(b.price.replace(/[^0-9]/g, ""));
+        const aPrice = parseInt(a.basePrice.toString().replace(/[^0-9]/g, ""));
+        const bPrice = parseInt(b.basePrice.toString().replace(/[^0-9]/g, ""));
         return bPrice - aPrice;
       });
     }
@@ -64,7 +64,7 @@ function ProductsContent() {
   return (
     <>
       {/* Header */}
-      <section className="pt-28 pb-12 bg-white border-b border-[#f0f0f0]">
+      <section className="pt-8 bg-white border-b border-[#f0f0f0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <p className="text-sm font-semibold text-[#6e6e73] tracking-widest uppercase mb-2">
             Our Collection
