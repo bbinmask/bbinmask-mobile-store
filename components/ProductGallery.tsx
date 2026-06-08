@@ -72,7 +72,7 @@ export default function ProductGallery({
       <div className="space-y-2 select-none">
         {/* ── Main image ── */}
         <div
-          className="relative aspect-square max-h-[calc(100vh-10rem)] min-h-48 rounded-3xl overflow-hidden bg-linear-to-b from-[#f9f9f9] to-[#efefef] cursor-zoom-in gallery-zoom-wrap"
+          className="relative aspect-square h-full w-full max-h-[calc(100vh-10rem)]  rounded-3xl overflow-hidden bg-linear-to-b from-[#f9f9f9] to-[#efefef] cursor-zoom-in gallery-zoom-wrap"
           onPointerDown={onPointerDown}
           onPointerUp={onPointerUp}
           onClick={() => setLightbox(true)}
@@ -82,7 +82,7 @@ export default function ProductGallery({
             height={500}
             src={images[active]}
             alt={`${name} – view ${active + 1}`}
-            className={`w-full h-full object-cover aspect-square transition-opacity duration-200 ${
+            className={`w-full h-full object-cover transition-opacity duration-200 ${
               fading ? "opacity-0" : "opacity-100"
             }`}
             draggable={false}
@@ -157,13 +157,13 @@ export default function ProductGallery({
 
         {/* ── Thumbnails ── */}
         {images.length > 1 && (
-          <div className="flex gap-2.5 p-1.5 overflow-x-auto scrollbar-hide">
+          <div className="flex gap-2.5 p-1.5 w-[99%] overflow-x-auto scrollbar-hide">
             {images.map((img, i) => (
               <button
                 key={i}
                 onMouseEnter={() => handleMouseEnter(i)}
                 onClick={() => goTo(i)}
-                className={`relative shrink-0 w-18 h-18 sm:w-14 sm:h-14 lg:w-18 lg:h-18 rounded-2xl overflow-hidden bg-[#f5f5f7] border-2 transition-all duration-200 ${
+                className={`relative shrink-0 w-14 h-14 lg:w-18 lg:h-18 rounded-2xl overflow-hidden bg-[#f5f5f7] border-2 transition-all duration-200 ${
                   i === active
                     ? "border-black/60 shadow-md scale-105"
                     : "border-transparent hover:border-black/60 hover:scale-105"

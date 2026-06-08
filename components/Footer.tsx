@@ -14,11 +14,11 @@ export default function Footer() {
                 <span className="text-black font-bold text-sm">iH</span>
               </div>
               <span className="text-xl font-semibold tracking-tight">
-                iPhone Hub
+                Mobile Store
               </span>
             </div>
             <p className="text-[#86868b] text-sm leading-relaxed max-w-sm">
-              Khatima&apos;s most trusted mobile store. We bring you the finest
+              Delhi&apos;s most trusted mobile store. We bring you the finest
               iPhones, Android devices, certified refurbished phones, and
               premium accessories at the best prices.
             </p>
@@ -81,7 +81,7 @@ export default function Footer() {
               <li className="flex items-start gap-2.5">
                 <MapPin size={15} className="text-[#86868b] mt-0.5 shrink-0" />
                 <span className="text-[#86868b] text-sm leading-relaxed">
-                  Khatima, Udham Singh Nagar,
+                  Delhi, Udham Singh Nagar,
                   <br />
                   Uttarakhand, India
                 </span>
@@ -99,8 +99,8 @@ export default function Footer() {
 
             <div className="mt-6 p-3 bg-white/5 rounded-xl border border-white/10">
               <p className="text-xs text-[#86868b] leading-relaxed">
-                📍 Serving Khatima & surrounding areas including Tanakpur,
-                Champawat, Pithoragarh & Haldwani
+                📍 Serving Delhi & surrounding areas including Noida &
+                Ghaziabad.
               </p>
             </div>
           </div>
@@ -108,7 +108,7 @@ export default function Footer() {
 
         <div className="border-t border-white/10 mt-12 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-[#86868b] text-sm">
-            &copy; 2026 iPhone Hub, Khatima. All rights reserved.
+            &copy; 2026 Mobile Store, Delhi. All rights reserved.
           </p>
           <p className="text-[#86868b] text-xs">
             Premium Phones. Trusted Deals.

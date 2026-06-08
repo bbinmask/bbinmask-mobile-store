@@ -24,9 +24,8 @@ const conditionOptions = [
 
 function ProductsContent() {
   const searchParams = useSearchParams();
-  const urlCategory = searchParams.get("category") || "all";
+  const category = searchParams.get("category") || "all";
 
-  const [category, setCategory] = useState(urlCategory);
   const [condition, setCondition] = useState("all");
   const [search, setSearch] = useState("");
   const [sortBy, setSortBy] = useState("default");
@@ -59,7 +58,20 @@ function ProductsContent() {
       });
     }
     return result;
-  }, [category, condition, search, sortBy]);
+  }, [condition, search, sortBy, searchParams]);
+
+  const handleCategoryClick = (catId: string) => {
+    const params = new URLSearchParams(searchParams.toString());
+
+    if (catId === "all") {
+      params.delete("category");
+    } else {
+      params.set("category", catId);
+    }
+
+    const newUrl = `${window.location.pathname}?${params.toString()}`;
+    window.history.pushState({}, "", newUrl);
+  };
 
   return (
     <>
@@ -103,7 +115,7 @@ function ProductsContent() {
               {categoryOptions.map((opt) => (
                 <button
                   key={opt.id}
-                  onClick={() => setCategory(opt.id)}
+                  onClick={() => handleCategoryClick(opt.id)}
                   className={`px-4 py-2.5 rounded-full text-sm font-medium transition-all duration-200 ${
                     category === opt.id
                       ? "bg-black text-white shadow-md"

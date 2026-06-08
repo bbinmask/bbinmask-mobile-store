@@ -1,57 +1,5 @@
-import React from "react";
 import { Star } from "lucide-react";
-
-const reviews = [
-  {
-    name: "Arjun Sharma",
-    location: "Khatima",
-    text: "Got my iPhone 14 Pro in perfect condition. Genuine product and super fast delivery!",
-    rating: 5,
-  },
-  {
-    name: "Priya Singh",
-    location: "Tanakpur",
-    text: "Best mobile store in the area. The refurbished iPhone feels brand new. Very happy!",
-    rating: 5,
-  },
-  {
-    name: "Rahul Bisht",
-    location: "Haldwani",
-    text: "Excellent service and very competitive prices. WhatsApp response was instant. Highly recommend!",
-    rating: 5,
-  },
-  {
-    name: "Sneha Joshi",
-    location: "Champawat",
-    text: "My go-to store for all phone needs. Staff is knowledgeable and honest about products.",
-    rating: 5,
-  },
-  {
-    name: "Amit Verma",
-    location: "Pithoragarh",
-    text: "Bought an Android flagship at a great price. Packaging was premium and delivery was quick.",
-    rating: 5,
-  },
-  {
-    name: "Kavya Negi",
-    location: "Khatima",
-    text: "The iPhone Hub team helped me choose the perfect phone within my budget. Amazing experience.",
-    rating: 5,
-  },
-  {
-    name: "Deepak Rawat",
-    location: "Lohaghat",
-    text: "Trustworthy store. Got a 6-month warranty on my refurbished iPhone 13. Zero issues so far.",
-    rating: 5,
-  },
-  {
-    name: "Meera Pandey",
-    location: "Almora",
-    text: "Clean store, genuine products, friendly staff. Will definitely come back for accessories too.",
-    rating: 5,
-  },
-];
-
+import { reviews } from "@/data/products";
 function ReviewCard({ review }: { review: (typeof reviews)[0] }) {
   return (
     <div className="shrink-0 w-70 bg-white/80 backdrop-blur-sm border border-white/60 rounded-2xl p-5 shadow-sm mx-2.5">

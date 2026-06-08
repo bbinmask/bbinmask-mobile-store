@@ -35,7 +35,7 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed z-50 transition-all bg-white duration-500 border ${
+      className={`fixed z-50 w-full overflow-hidden transition-all bg-white duration-500 border ${
         scrolled
           ? "glass top-2 left-2 right-2 opacity-80 border-[#d2d2d7]/50 shadow-sm"
           : "left-0 top-0 right-0 border-transparent"
@@ -46,13 +46,13 @@ export default function Header() {
         <Link href="/" className="flex items-center gap-2 group">
           <Image
             alt="Logo"
-            className="rounded-full w-8 h-8 bg-transparent flex items-center justify-center shadow-md group-hover:scale-110 transition-transform duration-300"
+            className="rounded-full w-6 h-6 bg-transparent flex items-center justify-center shadow-md group-hover:scale-110 transition-transform duration-300"
             width={64}
             height={64}
-            src="/logo.png"
+            src="/logo.svg"
           />
-          <span className="text-sm font-semibold text-[#1d1d1f] tracking-tighter hidden sm:block">
-            iPhone Hub
+          <span className="text-sm font-semibold  text-[#1d1d1f] tracking-tighter hidden sm:block">
+            Mobile Store
           </span>
         </Link>
 

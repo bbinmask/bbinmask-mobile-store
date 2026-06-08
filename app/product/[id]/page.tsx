@@ -89,7 +89,7 @@ export default function ProductDetailPage() {
     "bg-[#f5f5f7] text-[#6e6e73]";
 
   const waMsg = encodeURIComponent(
-    `Hi iPhone Hub! I want to buy the ${product.name} (${selectedVariant.color.name}, ${storageLabel}) for ${formatPrice(currentPrice)}. Please share more details.`,
+    `Hi Mobile Store! I want to buy the ${product.name} (${selectedVariant.color.name}, ${storageLabel}) for ${formatPrice(currentPrice)}. Please share more details.`,
   );
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${waMsg}`;
 
@@ -99,9 +99,9 @@ export default function ProductDetailPage() {
         <div className="max-w-7xl py-2 mx-auto px-4 sm:px-6">
           <div className="grid md:grid-cols-2 gap-12 lg:gap-6 items-start">
             {/* ── LEFT ── */}
-            <div className="animate-[fadeSlideLeft_.5s_.08s_cubic-bezier(.22,1,.36,1)_both]">
+            <div className="animate-[fadeSlideLeft_.5s_.08s_cubic-bezier(.22,1,.36,1)_both] w-full overflow-x-hidden">
               <ProductGallery
-                images={selectedVariant.color.images}
+                images={[...selectedVariant.color.images, ...product.images]}
                 name={product.name}
                 badge={product.badge}
               />
@@ -286,7 +286,7 @@ export default function ProductDetailPage() {
                 </div>
                 <div>
                   <p className="text-[13px] font-semibold text-[#1d1d1f]">
-                    Fast delivery — Khatima
+                    Fast delivery — Delhi
                   </p>
                   <p className="text-[12px] text-[#86868b] mt-0.5">
                     Same-day or next-day. WhatsApp us to confirm.
@@ -354,7 +354,7 @@ export default function ProductDetailPage() {
                       {
                         icon: Truck,
                         title: "Local Delivery",
-                        desc: "Same-day or next-day within Khatima. WhatsApp to confirm.",
+                        desc: "Same-day or next-day within Delhi. WhatsApp to confirm.",
                       },
                       {
                         icon: Shield,

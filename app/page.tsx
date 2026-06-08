@@ -38,14 +38,14 @@ export default function HomePage() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 bg-[#f5f5f7] text-[#1d1d1f] text-xs font-semibold px-4 py-2 rounded-full mb-8 border border-[#d2d2d7]">
             <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
-            Khatima&apos;s #1 Premium Mobile Store
+            Delhi&apos;s #1 Premium Mobile Store
           </div>
 
           <h1 className="text-6xl sm:text-7xl md:text-[96px] font-bold text-[#1d1d1f] tracking-tighter leading-none mb-6">
-            iPhone
+            Mobile
             <br />
             <span className="text-transparent bg-clip-text bg-linear-to-r from-[#1d1d1f] via-[#555] to-[#1d1d1f] pr-1">
-              Hub
+              Store
             </span>
           </h1>
 
@@ -55,7 +55,7 @@ export default function HomePage() {
           <p className="text-base text-[#86868b] mb-10 max-w-lg mx-auto leading-relaxed">
             Discover the latest iPhones, top Android flagships, certified
             refurbished devices, and premium accessories — all at the best
-            prices in Khatima.
+            prices in Delhi.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -188,10 +188,10 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="text-center mb-14">
             <p className="text-sm font-semibold text-[#86868b] tracking-widest uppercase mb-3">
-              Why iPhone Hub
+              Why Mobile Store
             </p>
             <h2 className="text-3xl md:text-5xl font-semibold tracking-tight">
-              The iPhone Hub difference
+              The Mobile Store difference
             </h2>
           </div>
 

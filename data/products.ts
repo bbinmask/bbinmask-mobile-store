@@ -1,17 +1,94 @@
-import img1 from "./images/iphone13-starlight.jpg";
-import img2 from "./images/iphone13pro-black.jpg";
-import img3 from "./images/iphone13pro-gold.jpg";
-import img4 from "./images/iphone13pro-white.jpg";
-import img5 from "./images/iphone13pro.jpg";
-import img6 from "./images/iphone13pro2.jpg";
-import img7 from "./images/iphone13pro3.jpg";
-import img8 from "./images/iphone13pro4.jpg";
-import img9 from "./images/iphone13pro5.jpg";
-import img10 from "./images/iphone13pro6.jpg";
-import img11 from "./images/iphone14-black.jpg";
-import img12 from "./images/iphone14pro-gold.jpg";
-import img13 from "./images/iphone14pro-white.jpg";
-import img14 from "./images/iphone14-white.jpg";
+import iphone13Blue from "./images/iphone/iphone13-blue.jpg";
+import iphone13Starlight from "./images/iphone/iphone13-starlight.jpg";
+import iphone13proBlack1 from "./images/iphone/iphone13pro-black1.jpg";
+import iphone13proBlack2 from "./images/iphone/iphone13pro-black2.jpg";
+import iphone13proBlack3 from "./images/iphone/iphone13pro-black3.jpg";
+import iphone13proGold1 from "./images/iphone/iphone13pro-gold1.jpg";
+import iphone13proGold2 from "./images/iphone/iphone13pro-gold2.jpg";
+import iphone13proWhite1 from "./images/iphone/iphone13pro-white1.jpg";
+
+import iphone14Black from "./images/iphone/iphone14-black.jpg";
+import iphone14White from "./images/iphone/iphone14-white.jpg";
+import iphone14proGold from "./images/iphone/iphone14pro-gold.jpg";
+import iphone14proGold2 from "./images/iphone/iphone14pro-gold2.jpg";
+import iphone14proWhite from "./images/iphone/iphone14pro-white.jpg";
+import iphone14promaxBlack1 from "./images/iphone/iphone14promax-black1.jpg";
+import iphone14promaxBlack2 from "./images/iphone/iphone14promax-black2.jpg";
+import iphone14promaxBlack3 from "./images/iphone/iphone14promax-black3.jpg";
+
+import iphone15Black1 from "./images/iphone/iphone15-black1.jpg";
+import iphone15Black2 from "./images/iphone/iphone15-black2.jpg";
+import iphone15Black3 from "./images/iphone/iphone15-black3.jpg";
+import iphone15Blue1 from "./images/iphone/iphone15-blue1.jpg";
+import iphone15Blue2 from "./images/iphone/iphone15-blue2.jpg";
+import iphone15Blue3 from "./images/iphone/iphone15-blue3.jpg";
+import iphone15proBlack1 from "./images/iphone/iphone15pro-black1.jpg";
+import iphone15proBlack2 from "./images/iphone/iphone15pro-black2.jpg";
+import iphone15proBlack3 from "./images/iphone/iphone15pro-black3.jpg";
+import iphone15promaxBlack1 from "./images/iphone/iphone15promax-black1.jpg";
+import iphone15promaxBlack2 from "./images/iphone/iphone15promax-black2.jpg";
+import iphone15promaxBlack3 from "./images/iphone/iphone15promax-black3.jpg";
+import iphone15promaxBlack4 from "./images/iphone/iphone15promax-black4.jpg";
+import iphone15promaxBlack5 from "./images/iphone/iphone15promax-black5.jpg";
+import iphone15promaxWhite1 from "./images/iphone/iphone15promax-white1.jpg";
+import iphone15promaxWhite2 from "./images/iphone/iphone15promax-white2.jpg";
+import iphone15promaxWhite3 from "./images/iphone/iphone15promax-white3.jpg";
+
+import iphone16White1 from "./images/iphone/iphone16-white1.jpg";
+import iphone16White2 from "./images/iphone/iphone16-white2.jpg";
+import iphone16White3 from "./images/iphone/iphone16-white3.jpg";
+import iphone16White4 from "./images/iphone/iphone16-white4.jpg";
+
+import iphone16proBlack1 from "./images/iphone/iphone16pro-black1.jpg";
+import iphone16proBlack2 from "./images/iphone/iphone16pro-black2.jpg";
+import iphone16proBlack3 from "./images/iphone/iphone16pro-black3.jpg";
+
+import iphone16proWhite1 from "./images/iphone/iphone16pro-white1.jpg";
+import iphone16proWhite2 from "./images/iphone/iphone16pro-white2.jpg";
+import iphone16proWhite3 from "./images/iphone/iphone16pro-white3.jpg";
+
+import iphone16promaxBlack1 from "./images/iphone/iphone16promax-black1.jpg";
+import iphone16promaxBlack2 from "./images/iphone/iphone16promax-black2.jpg";
+import iphone16promaxBlack3 from "./images/iphone/iphone16promax-black3.jpg";
+
+import iphone16promaxWhite1 from "./images/iphone/iphone16promax-white1.jpg";
+import iphone16promaxWhite2 from "./images/iphone/iphone16promax-white2.jpg";
+import iphone16promaxWhite3 from "./images/iphone/iphone16promax-white3.jpg";
+
+import iphone17Black1 from "./images/iphone/iphone17-black1.jpg";
+import iphone17Black2 from "./images/iphone/iphone17-black2.jpg";
+import iphone17Black3 from "./images/iphone/iphone17-black3.jpg";
+
+import iphone17Blue1 from "./images/iphone/iphone17-blue1.jpg";
+import iphone17Blue2 from "./images/iphone/iphone17-blue2.jpg";
+import iphone17Blue3 from "./images/iphone/iphone17-blue3.jpg";
+
+import iphone17White1 from "./images/iphone/iphone17-white1.jpg";
+import iphone17White2 from "./images/iphone/iphone17-white2.jpg";
+import iphone17White3 from "./images/iphone/iphone17-white2.jpg";
+
+import iphone17proSilver1 from "./images/iphone/iphone17pro-silver.jpg";
+import iphone17proSilver2 from "./images/iphone/iphone17pro-silver2.jpg";
+import iphone17proSilver3 from "./images/iphone/iphone17pro-silver3.jpg";
+
+import iphone17proOrange1 from "./images/iphone/iphone17pro-orange.jpg";
+import iphone17proOrange2 from "./images/iphone/iphone17pro-orange2.jpg";
+import iphone17proOrange3 from "./images/iphone/iphone17pro-orange3.jpg";
+
+import iphone17promaxOrange from "./images/iphone/iphone17promax-orange.jpg";
+import iphone17promaxOrange2 from "./images/iphone/iphone17promax-orange2.jpg";
+import iphone17promaxOrange3 from "./images/iphone/iphone17promax-orange3.jpg";
+
+import iphone17promaxWhite1 from "./images/iphone/iphone17promax-white1.jpg";
+import iphone17promaxWhite2 from "./images/iphone/iphone17promax-white2.jpg";
+import iphone17promaxWhite3 from "./images/iphone/iphone17promax-white3.jpg";
+
+// Androids
+
+import samsungS24Ultra from "./images/android/samsung-s24-ultra.jpg";
+
+// Banners
+
 import iPhone13ProBanner from "./images/banners/iphone13pro.jpg";
 import iPhone13Banner from "./images/banners/iphone13.jpg";
 import iPhone14Banner from "./images/banners/iphone14.jpg";
@@ -29,29 +106,21 @@ import googlePixel9Banner from "./images/banners/google-pixel-9.jpg";
 import googlePixel10ProBanner from "./images/banners/google-pixel-10pro.jpg";
 import samsungS24UltraBanner from "./images/banners/samsung-s24-ultra.jpg";
 import samsungS25UltraBanner from "./images/banners/samsung-s25-ultra.jpg";
+
+// Specs images
+import iphone17Box from "./images/specs/iphone17-box.jpg";
+import iPhone14_17 from "./images/specs/iPhone-14-17.jpg";
+import iphone13Spec1 from "./images/specs/iphone13spec1.jpg";
+import iphone14Specs from "./images/specs/iphone14-specs.jpg";
+import iphone14Specs2 from "./images/specs/iphone14-specs2.jpg";
+import iphone14promaxSpecs from "./images/specs/iphone14promax-specs.jpg";
+import iphone14promaxSpecs2 from "./images/specs/iphone14promax-specs2.jpg";
+import iphone15Spec1 from "./images/specs/iphone15-spec1.jpg";
+import iphone15Spec2 from "./images/specs/iphone15-spec2.jpg";
+import iphone17Spec1 from "./images/specs/iphone17-spec1.jpg";
+import iphone17Spec2 from "./images/specs/iphone17-spec2.jpg";
+
 import { Product } from "@/types/product.type";
-
-const images = [
-  img1.src,
-  img2.src,
-  img3.src,
-  img4.src,
-  img5.src,
-  img6.src,
-  img7.src,
-  img8.src,
-  img9.src,
-  img10.src,
-  img11.src,
-  img12.src,
-  img13.src,
-  img14.src,
-];
-
-function getRandomImages() {
-  const shuffled = images.sort(() => 0.5 - Math.random());
-  return shuffled.slice(0, 5);
-}
 
 export const products: Product[] = [
   // ==========================================
@@ -64,7 +133,7 @@ export const products: Product[] = [
     slug: "iphone-17-pro-max",
     brand: "apple",
     banner: iPhone17ProMaxBanner.src,
-    images: [],
+    images: [iphone17Spec1.src, iphone17Spec2.src, iPhone14_17.src],
     shortDescription: "The ultimate future flagship.",
     description:
       "Next-generation Apple silicon with revolutionary AI integration and ultimate camera system.",
@@ -74,7 +143,7 @@ export const products: Product[] = [
     rating: 4.8,
     condition: "New",
     featured: true,
-    badge: "Upcoming",
+    badge: "New",
     sold: 0,
     specs: [
       { label: "Chip", value: "A19 Pro" },
@@ -82,27 +151,35 @@ export const products: Product[] = [
     ],
     variants: [
       {
-        id: "17pm-black",
-        color: {
-          name: "Space Black Titanium",
-          hex: "#1c1c1c",
-          images: [],
-        },
-        storage: "256GB",
-        price: 159900,
-        stock: 50,
-        inStock: true,
-      },
-      {
         id: "17pm-silver",
         color: {
           name: "Silver Titanium",
           hex: "#e3e4e5",
-          images: [],
+          images: [
+            iphone17promaxWhite3.src,
+            iphone17promaxWhite1.src,
+            iphone17promaxWhite2.src,
+          ],
         },
         storage: "512GB",
         price: 149900,
         stock: 30,
+        inStock: true,
+      },
+      {
+        id: "17pm-orange",
+        color: {
+          name: "Sunset Orange",
+          hex: "#ff4500",
+          images: [
+            iphone17promaxOrange2.src,
+            iphone17promaxOrange.src,
+            iphone17promaxOrange3.src,
+          ],
+        },
+        storage: "256GB",
+        price: 159900,
+        stock: 50,
         inStock: true,
       },
     ],
@@ -116,7 +193,7 @@ export const products: Product[] = [
     slug: "iphone-17-pro",
     brand: "apple",
     banner: iPhone17ProBanner.src,
-    images: [],
+    images: [iphone17Spec1.src, iphone17Spec2.src, iPhone14_17.src],
     shortDescription: "Next-gen standard.",
     description:
       "Incredible performance with next-generation A18 architecture.",
@@ -125,16 +202,37 @@ export const products: Product[] = [
     reviews: 1200,
     rating: 4.8,
     condition: "New",
-    badge: "Upcoming",
+    badge: "New",
     sold: 0,
+    featured: true,
     specs: [{ label: "Chip", value: "A18 Bionic" }],
     variants: [
       {
-        id: "17-blue",
+        id: "17-silver",
         color: {
-          name: "Ocean Blue",
-          hex: "#007aff",
-          images: [],
+          name: "Silver",
+          hex: "#c0c0c0",
+          images: [
+            iphone17proSilver2.src,
+            iphone17proSilver1.src,
+            iphone17proSilver3.src,
+          ],
+        },
+        storage: "128GB",
+        price: 110000,
+        stock: 40,
+        inStock: true,
+      },
+      {
+        id: "17-orange",
+        color: {
+          name: "Sunset Orange",
+          hex: "#ff4500",
+          images: [
+            iphone17proOrange2.src,
+            iphone17proOrange1.src,
+            iphone17proOrange3.src,
+          ],
         },
         storage: "128GB",
         price: 109900,
@@ -152,7 +250,7 @@ export const products: Product[] = [
     slug: "iphone-17",
     brand: "apple",
     banner: iPhone17Banner.src,
-    images: [],
+    images: [iphone17Spec1.src, iphone17Spec2.src, iPhone14_17.src],
     shortDescription: "Next-gen standard.",
     description:
       "Incredible performance with next-generation A18 architecture.",
@@ -161,16 +259,40 @@ export const products: Product[] = [
     reviews: 1200,
     rating: 4.8,
     condition: "New",
-    badge: "Upcoming",
+    badge: "New",
     sold: 0,
     specs: [{ label: "Chip", value: "A18 Bionic" }],
     variants: [
+      {
+        id: "17-white",
+        color: {
+          name: "White",
+          hex: "#ffffff",
+          images: [iphone17White1.src, iphone17White2.src, iphone17White3.src],
+        },
+        storage: "128GB",
+        price: 95900,
+        stock: 40,
+        inStock: true,
+      },
+      {
+        id: "17-black",
+        color: {
+          name: "Black",
+          hex: "#000000",
+          images: [iphone17Black1.src, iphone17Black2.src, iphone17Black3.src],
+        },
+        storage: "128GB",
+        price: 94900,
+        stock: 40,
+        inStock: true,
+      },
       {
         id: "17-blue",
         color: {
           name: "Ocean Blue",
           hex: "#007aff",
-          images: [],
+          images: [iphone17Blue1.src, iphone17Blue2.src, iphone17Blue3.src],
         },
         storage: "128GB",
         price: 89900,
@@ -188,7 +310,7 @@ export const products: Product[] = [
     slug: "iphone-16-pro-max",
     brand: "apple",
     banner: iPhone16ProBanner.src,
-    images: [],
+    images: [iphone17Spec1.src, iphone17Spec2.src, iPhone14_17.src],
     shortDescription: "Titanium flagship power.",
     description: "A18 Pro chip with pro camera system.",
     basePrice: 159900,
@@ -206,11 +328,31 @@ export const products: Product[] = [
         color: {
           name: "Black Titanium",
           hex: "#2c2c2c",
-          images: [],
+          images: [
+            iphone16promaxBlack1.src,
+            iphone16promaxBlack2.src,
+            iphone16promaxBlack3.src,
+          ],
         },
         storage: "256GB",
         price: 159900,
         stock: 50,
+        inStock: true,
+      },
+      {
+        id: "16pm-white",
+        color: {
+          name: "White Titanium",
+          hex: "#f0ede8",
+          images: [
+            iphone16promaxWhite1.src,
+            iphone16promaxWhite2.src,
+            iphone16promaxWhite3.src,
+          ],
+        },
+        storage: "256GB",
+        price: 149900,
+        stock: 20,
         inStock: true,
       },
     ],
@@ -224,7 +366,7 @@ export const products: Product[] = [
     slug: "iphone-16",
     brand: "apple",
     banner: iPhone16Banner.src,
-    images: [],
+    images: [iphone17Spec1.src, iphone17Spec2.src, iPhone14_17.src],
     shortDescription: "Brilliant basics.",
     description: "Powerful everyday iPhone with new camera controls.",
     basePrice: 79900,
@@ -236,11 +378,16 @@ export const products: Product[] = [
     specs: [{ label: "Chip", value: "A18" }],
     variants: [
       {
-        id: "16-pink",
+        id: "16-white",
         color: {
-          name: "Pink",
-          hex: "#ff2d55",
-          images: [],
+          name: "White",
+          hex: "#ffffff",
+          images: [
+            iphone16White1.src,
+            iphone16White2.src,
+            iphone16White3.src,
+            iphone16White4.src,
+          ],
         },
         storage: "128GB",
         price: 79900,
@@ -258,7 +405,7 @@ export const products: Product[] = [
     slug: "iphone-16-pro",
     brand: "apple",
     banner: iPhone16ProBanner.src,
-    images: [],
+    images: [iphone17Spec1.src, iphone17Spec2.src, iPhone14_17.src],
     shortDescription: "Pro power, compact form.",
     description:
       "A18 Pro chip, titanium design, and a stunning 6.3-inch Super Retina XDR display with ProMotion.",
@@ -266,6 +413,7 @@ export const products: Product[] = [
     category: "iphone",
     reviews: 980,
     rating: 4.8,
+    featured: true,
     condition: "New",
     sold: 430,
     specs: [
@@ -280,7 +428,15 @@ export const products: Product[] = [
     variants: [
       {
         id: "16p-black",
-        color: { name: "Black Titanium", hex: "#2c2c2c", images: [] },
+        color: {
+          name: "Black Titanium",
+          hex: "#2c2c2c",
+          images: [
+            iphone16proBlack1.src,
+            iphone16proBlack2.src,
+            iphone16proBlack3.src,
+          ],
+        },
         storage: "128GB",
         price: 134900,
         stock: 40,
@@ -288,62 +444,18 @@ export const products: Product[] = [
       },
       {
         id: "16p-white",
-        color: { name: "White Titanium", hex: "#f0ede8", images: [] },
+        color: {
+          name: "White Titanium",
+          hex: "#f0ede8",
+          images: [
+            iphone16proWhite1.src,
+            iphone16proWhite2.src,
+            iphone16proWhite3.src,
+          ],
+        },
         storage: "256GB",
         price: 144900,
         stock: 25,
-        inStock: true,
-      },
-      {
-        id: "16p-desert",
-        color: { name: "Desert Titanium", hex: "#c8a882", images: [] },
-        storage: "256GB",
-        price: 144900,
-        stock: 20,
-        inStock: true,
-      },
-    ],
-    createdAt: new Date("2024-09-20"),
-    updatedAt: new Date("2024-09-20"),
-  },
-
-  {
-    id: "iphone-16-plus",
-    name: "iPhone 16 Plus",
-    slug: "iphone-16-plus",
-    brand: "apple",
-    banner: iPhone16PlusBanner.src,
-    images: [],
-    shortDescription: "Big screen, big battery.",
-    description:
-      "The largest standard iPhone with a 6.7-inch display and all-day battery life powered by the A18 chip.",
-    basePrice: 89900,
-    category: "iphone",
-    reviews: 620,
-    rating: 4.7,
-    condition: "New",
-    sold: 510,
-    specs: [
-      { label: "Chip", value: "A18" },
-      { label: "Display", value: "6.7-inch OLED" },
-      { label: "Camera", value: "48MP Fusion + 12MP Ultra Wide" },
-      { label: "Battery", value: "Up to 27 hrs video playback" },
-    ],
-    variants: [
-      {
-        id: "16pl-teal",
-        color: { name: "Teal", hex: "#5f8a8b", images: [] },
-        storage: "128GB",
-        price: 89900,
-        stock: 35,
-        inStock: true,
-      },
-      {
-        id: "16pl-ultramarine",
-        color: { name: "Ultramarine", hex: "#3d5a99", images: [] },
-        storage: "256GB",
-        price: 99900,
-        stock: 20,
         inStock: true,
       },
     ],
@@ -357,7 +469,7 @@ export const products: Product[] = [
     slug: "iphone-15-pro-max",
     brand: "apple",
     banner: iPhone15ProBanner.src,
-    images: [],
+    images: [iphone15Spec1.src, iphone15Spec2.src, iPhone14_17.src],
     shortDescription: "Titanium. The next generation.",
     description:
       "A17 Pro chip, titanium design, and a 5x optical zoom camera system in the largest Pro iPhone ever.",
@@ -367,6 +479,7 @@ export const products: Product[] = [
     rating: 4.8,
     condition: "New",
     sold: 1540,
+    featured: true,
     specs: [
       { label: "Chip", value: "A17 Pro" },
       { label: "Display", value: "6.7-inch OLED ProMotion" },
@@ -376,7 +489,16 @@ export const products: Product[] = [
     variants: [
       {
         id: "15pm-black",
-        color: { name: "Black Titanium", hex: "#2c2c2c", images: [] },
+        color: {
+          name: "Black Titanium",
+          hex: "#2c2c2c",
+          images: [
+            iphone15promaxBlack1.src,
+            iphone15promaxBlack3.src,
+            iphone15promaxBlack4.src,
+            iphone15promaxBlack5.src,
+          ],
+        },
         storage: "256GB",
         price: 149900,
         stock: 30,
@@ -384,7 +506,15 @@ export const products: Product[] = [
       },
       {
         id: "15pm-white",
-        color: { name: "White Titanium", hex: "#f0ede8", images: [] },
+        color: {
+          name: "White Titanium",
+          hex: "#f0ede8",
+          images: [
+            iphone15promaxWhite1.src,
+            iphone15promaxWhite2.src,
+            iphone15promaxWhite3.src,
+          ],
+        },
         storage: "256GB",
         price: 149900,
         stock: 20,
@@ -409,7 +539,7 @@ export const products: Product[] = [
     slug: "iphone-15-pro",
     brand: "apple",
     banner: iPhone15ProBanner.src,
-    images: [],
+    images: [iphone15Spec1.src, iphone15Spec2.src, iPhone14_17.src],
     shortDescription: "Pro. Beyond.",
     description:
       "A17 Pro chip with titanium design, Action Button, and a versatile 3x telephoto camera.",
@@ -436,7 +566,15 @@ export const products: Product[] = [
       },
       {
         id: "15p-black",
-        color: { name: "Black Titanium", hex: "#2c2c2c", images: [] },
+        color: {
+          name: "Black Titanium",
+          hex: "#2c2c2c",
+          images: [
+            iphone15proBlack1.src,
+            iphone15proBlack2.src,
+            iphone15proBlack3.src,
+          ],
+        },
         storage: "256GB",
         price: 144900,
         stock: 20,
@@ -461,7 +599,7 @@ export const products: Product[] = [
     slug: "iphone-15-plus",
     brand: "apple",
     banner: iPhone15PlusBanner.src,
-    images: [],
+    images: [iphone15Spec1.src, iphone15Spec2.src, iPhone14_17.src],
     shortDescription: "Supercharged. Super big.",
     description:
       "A16 Bionic chip with a stunning 6.7-inch display, Dynamic Island, and USB‑C in a big, beautiful design.",
@@ -505,7 +643,7 @@ export const products: Product[] = [
     slug: "iphone-15",
     brand: "apple",
     banner: iPhone15Banner.src,
-    images: [],
+    images: [iphone15Spec1.src, iphone15Spec2.src, iPhone14_17.src],
     shortDescription: "A new era for iPhone.",
     description:
       "A16 Bionic chip, Dynamic Island, 48MP camera, and USB-C — all in a sleek color-infused glass design.",
@@ -524,7 +662,11 @@ export const products: Product[] = [
     variants: [
       {
         id: "15-black",
-        color: { name: "Black", hex: "#1c1c1c", images: [] },
+        color: {
+          name: "Black",
+          hex: "#1c1c1c",
+          images: [iphone15Black1.src, iphone15Black2.src, iphone15Black3.src],
+        },
         storage: "128GB",
         price: 79900,
         stock: 50,
@@ -532,7 +674,11 @@ export const products: Product[] = [
       },
       {
         id: "15-blue",
-        color: { name: "Blue", hex: "#a2b8d8", images: [] },
+        color: {
+          name: "Blue",
+          hex: "#a2b8d8",
+          images: [iphone15Blue1.src, iphone15Blue2.src, iphone15Blue3.src],
+        },
         storage: "128GB",
         price: 79900,
         stock: 40,
@@ -557,7 +703,11 @@ export const products: Product[] = [
     slug: "iphone-14-pro-max",
     brand: "apple",
     banner: iPhone14ProMaxBanner.src,
-    images: [],
+    images: [
+      iphone14promaxSpecs.src,
+      iphone14promaxSpecs2.src,
+      iPhone14_17.src,
+    ],
     shortDescription: "Pro Max. Always leading.",
     description:
       "A16 Bionic chip, Dynamic Island, Always-On display, and a 48MP camera system in the largest Pro form factor.",
@@ -576,7 +726,15 @@ export const products: Product[] = [
     variants: [
       {
         id: "14pm-space",
-        color: { name: "Space Black", hex: "#1c1c1e", images: [] },
+        color: {
+          name: "Space Black",
+          hex: "#1c1c1e",
+          images: [
+            iphone14promaxBlack1.src,
+            iphone14promaxBlack2.src,
+            iphone14promaxBlack3.src,
+          ],
+        },
         storage: "256GB",
         price: 129900,
         stock: 25,
@@ -609,7 +767,11 @@ export const products: Product[] = [
     slug: "iphone-14-pro",
     brand: "apple",
     banner: iPhone14ProMaxBanner.src,
-    images: [],
+    images: [
+      iPhone14_17.src,
+      iphone14promaxSpecs.src,
+      iphone14promaxSpecs2.src,
+    ],
     shortDescription: "Dynamic Island. Always On.",
     description:
       "A16 Bionic, Dynamic Island, Always-On display, and a class-leading 48MP main camera.",
@@ -644,7 +806,11 @@ export const products: Product[] = [
       },
       {
         id: "14p-gold",
-        color: { name: "Gold", hex: "#f4e0b5", images: [] },
+        color: {
+          name: "Gold",
+          hex: "#f4e0b5",
+          images: [iphone14proGold.src, iphone14proGold2.src],
+        },
         storage: "256GB",
         price: 129900,
         stock: 12,
@@ -661,7 +827,11 @@ export const products: Product[] = [
     slug: "iphone-14-plus",
     brand: "apple",
     banner: iPhone14Banner.src,
-    images: [],
+    images: [
+      iPhone14_17.src,
+      iphone14promaxSpecs.src,
+      iphone14promaxSpecs2.src,
+    ],
     shortDescription: "Big and capable.",
     description:
       "A15 Bionic chip in a larger 6.7-inch design with all-day battery life and impressive camera capabilities.",
@@ -713,7 +883,7 @@ export const products: Product[] = [
     slug: "iphone-14",
     brand: "apple",
     banner: iPhone14Banner.src,
-    images: [],
+    images: [iPhone14_17.src, iphone14Specs.src, iphone14Specs2.src],
     shortDescription: "Loved by all.",
     description:
       "A15 Bionic chip, Crash Detection, Emergency SOS via satellite, and a great dual-camera system.",
@@ -732,7 +902,11 @@ export const products: Product[] = [
     variants: [
       {
         id: "14-midnight",
-        color: { name: "Midnight", hex: "#1c1c1e", images: [] },
+        color: {
+          name: "Midnight",
+          hex: "#1c1c1e",
+          images: [iphone14Black.src],
+        },
         storage: "128GB",
         price: 69900,
         stock: 40,
@@ -759,65 +933,13 @@ export const products: Product[] = [
     updatedAt: new Date("2022-09-16"),
   },
 
-  // {
-  //   id: "iphone-13-pro-max",
-  //   name: "iPhone 13 Pro Max",
-  //   slug: "iphone-13-pro-max",
-  //   brand: "apple",
-  //   banner: "",
-  //   images: [],
-  //   shortDescription: "Pro in every sense.",
-  //   description:
-  //     "A15 Bionic chip, ProMotion display, and a pro camera system with macro photography in the biggest Pro ever.",
-  //   basePrice: 109900,
-  //   category: "iphone",
-  //   reviews: 4800,
-  //   rating: 4.7,
-  //   condition: "New",
-  //   sold: 4500,
-  //   specs: [
-  //     { label: "Chip", value: "A15 Bionic" },
-  //     { label: "Display", value: "6.7-inch OLED ProMotion" },
-  //     { label: "Camera", value: "12MP Main + Ultra Wide + 3x Telephoto + Macro" },
-  //     { label: "Build", value: "Stainless Steel" },
-  //   ],
-  //   variants: [
-  //     {
-  //       id: "13pm-graphite",
-  //       color: { name: "Graphite", hex: "#4b4b4b", images: [] },
-  //       storage: "256GB",
-  //       price: 109900,
-  //       stock: 20,
-  //       inStock: true,
-  //     },
-  //     {
-  //       id: "13pm-sierra",
-  //       color: { name: "Sierra Blue", hex: "#6e9db5", images: [] },
-  //       storage: "256GB",
-  //       price: 109900,
-  //       stock: 18,
-  //       inStock: true,
-  //     },
-  //     {
-  //       id: "13pm-gold",
-  //       color: { name: "Gold", hex: "#f4e0b5", images: [] },
-  //       storage: "512GB",
-  //       price: 129900,
-  //       stock: 10,
-  //       inStock: true,
-  //     },
-  //   ],
-  //   createdAt: new Date("2021-09-24"),
-  //   updatedAt: new Date("2021-09-24"),
-  // },
-
   {
     id: "iphone-13-pro",
     name: "iPhone 13 Pro",
     slug: "iphone-13-pro",
     brand: "apple",
     banner: iPhone13ProBanner.src,
-    images: [],
+    images: [iphone13Spec1.src],
     shortDescription: "Pro camera. Pro display.",
     description:
       "A15 Bionic, ProMotion display, macro photography, and the brightest Pro display ever.",
@@ -839,7 +961,15 @@ export const products: Product[] = [
     variants: [
       {
         id: "13p-graphite",
-        color: { name: "Graphite", hex: "#4b4b4b", images: [] },
+        color: {
+          name: "Graphite",
+          hex: "#4b4b4b",
+          images: [
+            iphone13proBlack1.src,
+            iphone13proBlack2.src,
+            iphone13proBlack3.src,
+          ],
+        },
         storage: "128GB",
         price: 99900,
         stock: 20,
@@ -872,11 +1002,11 @@ export const products: Product[] = [
     slug: "iphone-13",
     brand: "apple",
     banner: iPhone13Banner.src,
-    images: [],
+    images: [iphone13Spec1.src],
     shortDescription: "Your next upgrade.",
     description:
       "A15 Bionic chip, advanced dual-camera system, and all-day battery life in a stunning design.",
-    basePrice: 59900,
+    basePrice: 38900,
     category: "iphone",
     reviews: 6100,
     rating: 4.7,
@@ -890,93 +1020,33 @@ export const products: Product[] = [
     ],
     variants: [
       {
-        id: "13-midnight",
-        color: { name: "Midnight", hex: "#1c1c1e", images: [] },
-        storage: "128GB",
-        price: 59900,
-        stock: 35,
-        inStock: true,
-      },
-      {
         id: "13-starlight",
-        color: { name: "Starlight", hex: "#f5f0e8", images: [] },
+        color: {
+          name: "Starlight",
+          hex: "#f5f0e8",
+          images: [iphone13Starlight.src],
+        },
         storage: "128GB",
         price: 59900,
         stock: 30,
         inStock: true,
       },
       {
-        id: "13-pink",
-        color: { name: "Pink", hex: "#fadbd8", images: [] },
-        storage: "256GB",
-        price: 69900,
-        stock: 25,
-        inStock: true,
-      },
-      {
         id: "13-blue",
-        color: { name: "Blue", hex: "#aec6cf", images: [] },
+        color: {
+          name: "Blue",
+          hex: "#aec6cf",
+          images: [iphone13Blue.src],
+        },
         storage: "128GB",
-        price: 59900,
-        stock: 28,
+        price: 45900,
+        stock: 25,
         inStock: true,
       },
     ],
     createdAt: new Date("2021-09-24"),
     updatedAt: new Date("2021-09-24"),
   },
-
-  // {
-  //   id: "iphone-13-mini",
-  //   name: "iPhone 13 mini",
-  //   slug: "iphone-13-mini",
-  //   brand: "apple",
-  //   banner: "",
-  //   images: [],
-  //   shortDescription: "Tiny but mighty.",
-  //   description:
-  //     "A15 Bionic chip and advanced dual-camera system packed into the most compact iPhone with the longest battery life ever in a mini.",
-  //   basePrice: 49900,
-  //   category: "iphone",
-  //   reviews: 2800,
-  //   rating: 4.6,
-  //   condition: "New",
-  //   sold: 2300,
-  //   specs: [
-  //     { label: "Chip", value: "A15 Bionic" },
-  //     { label: "Display", value: "5.4-inch OLED" },
-  //     { label: "Camera", value: "12MP Main + 12MP Ultra Wide" },
-  //     { label: "Size", value: "Smallest, lightest Pro‑class iPhone" },
-  //   ],
-  //   variants: [
-  //     {
-  //       id: "13m-midnight",
-  //       color: { name: "Midnight", hex: "#1c1c1e", images: [] },
-  //       storage: "128GB",
-  //       price: 49900,
-  //       stock: 25,
-  //       inStock: true,
-  //     },
-  //     {
-  //       id: "13m-starlight",
-  //       color: { name: "Starlight", hex: "#f5f0e8", images: [] },
-  //       storage: "128GB",
-  //       price: 49900,
-  //       stock: 20,
-  //       inStock: true,
-  //     },
-  //     {
-  //       id: "13m-red",
-  //       color: { name: "(PRODUCT)RED", hex: "#bf1c2c", images: [] },
-  //       storage: "256GB",
-  //       price: 59900,
-  //       stock: 15,
-  //       inStock: true,
-  //     },
-  //   ],
-  //   createdAt: new Date("2021-09-24"),
-  //   updatedAt: new Date("2021-09-24"),
-  // },
 
   // ==========================================
   // SAMSUNG GALAXY
@@ -996,7 +1066,7 @@ export const products: Product[] = [
     reviews: 1200,
     rating: 4.8,
     condition: "New",
-    featured: true,
+    featured: false,
     sold: 540,
     specs: [{ label: "Chip", value: "Snapdragon 8 Gen 4" }],
     variants: [
@@ -1039,7 +1109,7 @@ export const products: Product[] = [
         color: {
           name: "Titanium Black",
           hex: "#000000",
-          images: [],
+          images: [samsungS24Ultra.src],
         },
         storage: "256GB",
         price: 129999,
@@ -1070,7 +1140,7 @@ export const products: Product[] = [
     rating: 4.8,
     condition: "New",
     featured: true,
-    badge: "Upcoming",
+    badge: "New",
     sold: 0,
     specs: [{ label: "Chip", value: "Tensor G5" }],
     variants: [
@@ -1160,16 +1230,16 @@ export const reviews = [
   {
     id: 1,
     name: "Rahul Sharma",
-    location: "Khatima",
+    location: "Delhi",
     rating: 5,
-    text: "Best phone shop in Khatima! Got my iPhone 15 Pro at an amazing price. The team was very helpful and honest about the specs. Highly recommended!",
+    text: "Best phone shop in Delhi! Got my iPhone 15 Pro at an amazing price. The team was very helpful and honest about the specs. Highly recommended!",
     product: "iPhone 15 Pro",
     initials: "RS",
   },
   {
     id: 2,
     name: "Priya Singh",
-    location: "Rudrapur",
+    location: "Sector 10, Noida",
     rating: 5,
     text: "Bought a refurbished iPhone 13 and it's working perfectly. Felt like a brand new phone. The warranty service gave me confidence. Will buy again!",
     product: "iPhone 13 Refurbished",
@@ -1178,7 +1248,7 @@ export const reviews = [
   {
     id: 3,
     name: "Amit Kumar",
-    location: "Haldwani",
+    location: "Delhi",
     rating: 5,
     text: "WhatsApp inquiry was super fast. Got all details in minutes and the phone was delivered safely. Premium experience from start to finish.",
     product: "Samsung Galaxy S24",
@@ -1187,16 +1257,16 @@ export const reviews = [
   {
     id: 4,
     name: "Sneha Rawat",
-    location: "Pithoragarh",
+    location: "Ghaziabad",
     rating: 5,
-    text: "Trusted store! I was skeptical about buying refurbished but iPhone Hub changed my mind. My iPhone 12 looks and works like new. Love it!",
+    text: "Trusted store! I was skeptical about buying refurbished but Mobile Store changed my mind. My iPhone 12 looks and works like new. Love it!",
     product: "iPhone 12 Refurbished",
     initials: "SR",
   },
   {
     id: 5,
     name: "Deepak Joshi",
-    location: "Tanakpur",
+    location: "Delhi",
     rating: 5,
     text: "Got AirPods Pro here. Original product, sealed box, great price. The shop has a very premium feel. Best mobile accessories in the area!",
     product: "AirPods Pro 2",
@@ -1205,7 +1275,7 @@ export const reviews = [
   {
     id: 6,
     name: "Kavita Bisht",
-    location: "Champawat",
+    location: "Sector 42, Noida",
     rating: 5,
     text: "Amazing customer service! They helped me choose between two phones and gave honest advice. No pushy selling. Very transparent and reliable.",
     product: "iPhone 16",
@@ -1214,18 +1284,18 @@ export const reviews = [
   {
     id: 7,
     name: "Vikram Pant",
-    location: "Lohaghat",
+    location: "Delhi",
     rating: 5,
-    text: "The refurbished phone exchange was smooth and fair. Got a great price for my old phone. iPhone Hub is the go-to store for all mobile needs!",
+    text: "The refurbished phone exchange was smooth and fair. Got a great price for my old phone. Mobile Store is the go-to store for all mobile needs!",
     product: "iPhone 14 Pro",
     initials: "VP",
   },
   {
     id: 8,
     name: "Meena Arya",
-    location: "Khatima",
+    location: "Delhi",
     rating: 5,
-    text: "My son recommended iPhone Hub and I'm glad I came here. Staff explained everything clearly. Got exactly what I needed at the right price.",
+    text: "My son recommended Mobile Store and I'm glad I came here. Staff explained everything clearly. Got exactly what I needed at the right price.",
     product: "iPhone 15",
     initials: "MA",
   },
