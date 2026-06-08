@@ -13,6 +13,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { WhatsappIcon, WhatsappIconWhite } from "@/components/icon";
+import img from "../data/images/iphone/iphone16promax-white1.jpg";
 
 const featuredProducts = products.filter((p) => p.featured);
 
@@ -280,10 +281,10 @@ export default function HomePage() {
               </div>
               <div className="relative h-72 md:h-full min-h-85">
                 <Image
-                  src="https://images.unsplash.com/photo-1695048133142-1a20484429be?w=800&q=80"
+                  src={img.src}
                   alt="iPhone 16 Pro Max"
                   fill
-                  className="object-cover"
+                  className="object-contain"
                 />
               </div>
             </div>
